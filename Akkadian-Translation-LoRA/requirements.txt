@@ -1,0 +1,4 @@
+huggingface_hub==1.7.1
+pandas==3.0.2
+Requests==2.33.1
+urllib3==2.6.3
